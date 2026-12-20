@@ -12,6 +12,8 @@
 
 ____
 ## [v2.13.0] - 2026-12-20
+### Changed
+
 - Updated jwlCore libs to v1.3.0
   - More accurate counts
 
