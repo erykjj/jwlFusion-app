@@ -11,6 +11,10 @@
 ### Removed
 
 ____
+## [v2.13.0] - 2026-12-20
+- Updated jwlCore libs to v1.3.0
+  - More accurate counts
+
 ## [v2.12.0] - 2026-12-18
 ### Changed
 
@@ -286,6 +290,7 @@ ____
 - Initial BETA release for testing
 
 ____
+[v2.13.0]:https://github.com/erykjj/jwlFusion-app/releases/tag/v2.13.0
 [v2.12.0]:https://github.com/erykjj/jwlFusion-app/releases/tag/v2.12.0
 [v2.11.0]:https://github.com/erykjj/jwlFusion-app/releases/tag/v2.11.0
 [v2.10.0]:https://github.com/erykjj/jwlFusion-app/releases/tag/v2.10.0
